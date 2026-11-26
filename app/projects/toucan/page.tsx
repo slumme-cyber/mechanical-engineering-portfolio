@@ -497,8 +497,8 @@ export default function TouCanProjectPage() {
 
           <p className="mt-8 max-w-3xl text-lg leading-8 text-slate-600">
             TouCan was completed under the guidance of Dr. Richard L.
-            Clark, Jr. throughout Virginia Tech's engineering design
-            curriculum. During the semester he evaluated our team's
+            Clark, Jr. throughout Virginia Tech&apos;s engineering design
+            curriculum. During the semester he evaluated our team&apos;s
             engineering process, technical decisions, CAD development,
             prototype integration, collaboration, and final presentation.
           </p>

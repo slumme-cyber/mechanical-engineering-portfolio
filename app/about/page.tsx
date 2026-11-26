@@ -80,7 +80,7 @@ export default function AboutPage() {
             <p className="mt-8 max-w-3xl text-lg leading-8 text-slate-600 sm:text-xl sm:leading-9">
               I am a mechanical engineering student at Virginia Tech with
               experience in CAD, product development, surveying, construction,
-              and rapid prototyping. My interest in engineering started less in a classroom and more standing next to a total station on a job site, seeing how a design on paper actually meets dirt, weather, and people's schedules. That's the gap I like working in.
+              and rapid prototyping. My interest in engineering started less in a classroom and more standing next to a total station on a job site, seeing how a design on paper actually meets dirt, weather, and people&apos;s schedules. That&apos;s the gap I like working in.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
@@ -139,7 +139,7 @@ export default function AboutPage() {
             <p>
               My engineering interests developed through a combination of
               coursework, design projects, field experience, and exposure to
-              the construction and land-development process. I'm also a general member of the
+              the construction and land-development process. I&apos;m also a general member of the
 
 American Society of Mechanical Engineers
 
@@ -234,7 +234,7 @@ American Society of Mechanical Engineers
             </p>
 
             <p>
-              I want to end up somewhere the tolerances actually matter. Automotive and aerospace appeal to me because the margin for error is small and the stakes are real, and that's the kind of pressure that got me hooked on surveying and CAD in the first place.
+              I want to end up somewhere the tolerances actually matter. Automotive and aerospace appeal to me because the margin for error is small and the stakes are real, and that&apos;s the kind of pressure that got me hooked on surveying and CAD in the first place.
             </p>
           </div>
         </div>
