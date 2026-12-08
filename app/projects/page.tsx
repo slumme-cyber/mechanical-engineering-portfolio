@@ -39,6 +39,28 @@ const featuredProjects: Project[] = [
     status: "completed",
     featured: true,
   },
+  {
+    title: "CFD Straw Flow",
+    category: "Computational Fluid Dynamics",
+    description:
+      "A laminar pipe-flow problem solved by hand and in Ansys Fluent, showing how the entrance region adds pressure drop that textbook theory leaves out.",
+    image: "/images/cfd-straw/geometry.png",
+    href: "/projects/cfd-straw-flow",
+    tools: ["Ansys Fluent", "Meshing", "Fluid Dynamics"],
+    status: "completed",
+    featured: true,
+  },
+  {
+    title: "Bolted Joint FEA",
+    category: "Finite Element Analysis",
+    description:
+      "An Ansys model of a preloaded bolted joint, with elastic and plastic runs and a mesh convergence study, validated against hand calculations and lab test data.",
+    image: "/images/bolted-joint/loads-supports.png",
+    href: "/projects/bolted-joint-fea",
+    tools: ["Ansys Mechanical", "Contact", "Plasticity"],
+    status: "completed",
+    featured: true,
+  },
 ];
 
 const westwoodProjects: Project[] = [
