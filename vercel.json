@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node build.mjs --dist",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/resume.pdf", "destination": "/assets/resume.pdf", "permanent": true },
+    { "source": "/about", "destination": "/#about", "permanent": true },
+    { "source": "/contact", "destination": "/#contact", "permanent": true },
+    { "source": "/references", "destination": "/#references", "permanent": true },
+    { "source": "/projects", "destination": "/#work", "permanent": true },
+    { "source": "/projects/engineering-portfolio", "destination": "/#work", "permanent": true },
+    { "source": "/projects/miata-maintenance", "destination": "/work/miata", "permanent": true },
+    { "source": "/projects/westwood/:path*", "destination": "/work/westwood", "permanent": true },
+    { "source": "/projects/:slug(toucan|westwood|ir-crosswalk|bolted-joint-fea|cfd-straw-flow|atlas)", "destination": "/work/:slug", "permanent": true }
+  ]
+}
