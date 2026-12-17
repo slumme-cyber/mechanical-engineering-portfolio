@@ -21,9 +21,7 @@ function page({ title, desc, base, body, bodyClass = "" }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="icon" href="data:image/svg+xml,${encodeURIComponent(
-    `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='#16181d'/><text x='32' y='43' font-family='Arial Narrow,Arial' font-weight='800' font-size='30' fill='#f3f0e8' text-anchor='middle'>SL</text><rect x='8' y='50' width='48' height='4' fill='#e0452b'/></svg>`
-  )}">
+<link rel="icon" type="image/svg+xml" href="${base}assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
