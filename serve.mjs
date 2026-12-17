@@ -9,7 +9,7 @@ const port = Number(process.env.PORT) || 4321;
 const types = {
   ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript",
   ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml",
-  ".pdf": "application/pdf",
+  ".pdf": "application/pdf", ".webmanifest": "application/manifest+json",
 };
 
 createServer(async (req, res) => {

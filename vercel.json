@@ -5,6 +5,11 @@
   "buildCommand": "node build.mjs --dist",
   "outputDirectory": "dist",
   "cleanUrls": true,
+  "rewrites": [
+    { "source": "/apple-touch-icon.png", "destination": "/assets/icons/apple-touch-icon.png" },
+    { "source": "/apple-touch-icon-precomposed.png", "destination": "/assets/icons/apple-touch-icon.png" },
+    { "source": "/favicon.ico", "destination": "/assets/icons/icon-192.png" }
+  ],
   "redirects": [
     { "source": "/resume.pdf", "destination": "/assets/resume.pdf", "permanent": true },
     { "source": "/about", "destination": "/#about", "permanent": true },
